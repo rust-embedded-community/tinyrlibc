@@ -16,6 +16,7 @@
 mod abs;
 mod itoa;
 mod memchr;
+mod memcpy;
 mod qsort;
 mod rand_r;
 mod snprintf;
@@ -54,6 +55,8 @@ pub use self::itoa::utoa;
 pub use self::malloc::{calloc, free, malloc, realloc};
 #[cfg(feature = "memchr")]
 pub use self::memchr::memchr;
+#[cfg(feature = "memcpy")]
+pub use self::memcpy::memcpy;
 #[cfg(feature = "qsort")]
 pub use self::qsort::qsort;
 #[cfg(feature = "rand")]

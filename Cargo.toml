@@ -30,6 +30,7 @@ all = [
     "isupper",
     "itoa",
     "memchr",
+    "memcpy",
     "qsort",
     "rand_r",
     "rand",
@@ -64,6 +65,7 @@ isspace = []
 isupper = []
 itoa = []
 memchr = []
+memcpy = []
 qsort = []
 rand_r = []
 rand = ["rand_r", "dep:portable-atomic"]
